@@ -1,0 +1,5 @@
+JBS Dev's Joe Rose on the 'AI last mile': the next wave isn't better models — it's running them efficiently on laptops, not data centers.
+
+Bonus take: stop waiting for clean data. Modern LLMs already handle the mess.
+
+https://www.artificialintelligence-news.com/news/jbs-dev-on-imperfect-data-and-the-ai-last-mile-from-model-capability-to-cost-sustainability/
